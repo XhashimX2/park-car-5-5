@@ -1,0 +1,11 @@
+{
+  "name": "Park Master",
+  "short_name": "ParkMaster",
+  "description": "3D precision parking simulator with AI coach and map editor",
+  "start_url": ".",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": []
+}

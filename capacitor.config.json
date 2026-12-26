@@ -1,0 +1,7 @@
+{
+  "appId": "com.parkcar.claude55",
+  "appName": "Park Car 5.5",
+  "webDir": "dist",
+  "backgroundColor": "#070a16",
+  "android": { "allowMixedContent": false }
+}
